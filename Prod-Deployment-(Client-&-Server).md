@@ -184,9 +184,9 @@ vim /etc/nginx/conf.d/auth.conf
    default              "allow:*"; # Uncomment this
 ```
 
-Run `nginx -t` and ensure there are no syntax errors
-Finally, run `systemctl restart nginx`
-Run the [LTI tool](https://ltilib.uqcloud.net/connector/)
-Ensure the url is the same as the `LOGIN_PAGE` field in the `/opt/server/dist/config.json`
-Ensure the `Secret Key` is the `SECRET_KEY` in the same config file.
-Click `Send Request`
+1. Run `nginx -t` and ensure there are no syntax errors
+2. Finally, run `systemctl restart nginx`
+3. Run the [LTI tool](https://ltilib.uqcloud.net/connector/)
+4. Ensure the url is the same as the `LOGIN_PAGE` field in the `/opt/server/dist/config.json`
+5. Ensure the `Secret Key` is the `SECRET_KEY` in the same config file.
+6. Click `Send Request`
