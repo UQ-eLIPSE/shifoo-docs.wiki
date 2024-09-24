@@ -31,7 +31,7 @@ Repeat these steps for `shifoo-client`, `coderunner-server` and `muLTI`
 2. Add all the keys using `ssh-add`. i.e. `ssh-add ~/.ssh/id_ed25519_shifoo_server`.
 
 Now we're set to clone client and server repo:
-```zsh
+```gitattributes
 git clone git@github.com:UQ-eLIPSE/shifoo-server.git
 git clone git@github.com:UQ-eLIPSE/shifoo-client.git
 ```
