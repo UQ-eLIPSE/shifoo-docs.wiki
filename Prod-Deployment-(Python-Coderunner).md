@@ -25,11 +25,12 @@ Install python and its dependencies
 ```zsh
 sudo apt-get update && sudo apt-get upgrade
 sudo apt-get install python3.11
-sudo update-alternatives --install /usr/bin/python3 python3 /usr/bin/python3.11 1
-python3 --version # Should be python3.11.0
+sudo update-alternatives --install /usr/bin/python3 python3 /usr/bin/python3.12 1
+sudo update-alternatives --config python3 # Choose python3.12
+python3 --version # Should be python3.12
 sudo apt install python3-pip
 apt install build-essential tcl tk tcl-dev tk-dev xvfb x11-apps x11-utils
-python3.11 -m pip install numpy scipy matplotlib ipython jupyter pandas sympy nose
+python3.12 -m pip install numpy scipy matplotlib ipython jupyter pandas sympy nose
 # If the above didn't work try: pip install numpy scipy matplotlib ipython jupyter pandas sympy nose
 ```
 ```zsh
