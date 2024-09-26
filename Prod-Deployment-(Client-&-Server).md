@@ -81,7 +81,7 @@ Paste the following:
     },
     "GIT_FOLDER": "/opt/server/git/",
     "GIT_REPO": "/opt/server/git/repo",
-    "ALLOWED_ROLES": ["urn:lti:role:ims/lis/Instructor", "urn:lti:role:ims/lis/Leader", "urn:lti:role:ims/lis/TeachingAssistant", "urn:lti:instrole:ims/lis/Staff"]
+    "ALLOWED_ROLES": [] # CHANGE
 }
 ```
 `DATABASE_PASSWORD` is retrieved by typing `mdata-get mysql_pw` in the zone.
