@@ -149,3 +149,4 @@ triton instance create --name=shifoox-java22x-004 --tag='triton.cns.services=shi
 triton instance create --name=shifoox-java22x-005 --tag='triton.cns.services=shifoox-java22x' --network=zones --affinity='instance!=shifoox-java22x-001' --affinity='instance!=shifoox-java22x-002' --affinity='instance!=shifoox-java22x-003' --affinity='instance!=shifoox-java22x-004' shifoox-java22x z1-standard
 ```
 `zinfo shifoox-java22x` to view all the create instances
+> To test each zone, refer to https://github.com/UQ-eLIPSE/shifoo-docs/wiki/Coderunners-zone-testing
