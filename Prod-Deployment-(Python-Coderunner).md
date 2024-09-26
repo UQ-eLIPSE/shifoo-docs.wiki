@@ -82,7 +82,7 @@ Monkey Service
 2. Paste the following:
 ```service
 [Unit]
-Description=ShiFoo Python3.11 Code Executor.
+Description=ShiFoo Python3.12 Code Executor.
 [Service]
 Type=simple
 User=monkey
