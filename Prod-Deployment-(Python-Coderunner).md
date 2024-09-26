@@ -141,3 +141,8 @@ triton instance create --name=shifoox-py312x-004 --tag='triton.cns.services=shif
 triton instance create --name=shifoox-py312x-005 --tag='triton.cns.services=shifoox-py312x' --network=zones --affinity='instance!=shifoox-py312x-001' --affinity='instance!=shifoox-py312x-002' --affinity='instance!=shifoox-py312x-003' --affinity='instance!=shifoox-py312x-004' shifoox-py312x z1-standard
 ```
 
+## More
+If old coderunners are set and needs to be ignored, its tags can be set to something else other than `shifoox-py312x`
+```zsh
+triton instance tag set shifoox-py312x-001 triton.cns.services=shifoo-py311x-old
+```
