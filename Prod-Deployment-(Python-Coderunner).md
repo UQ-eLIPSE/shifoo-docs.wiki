@@ -131,3 +131,13 @@ systemctl restart rsyslog
 systemctl status rsyslog # Should be active
 tail -f /var/log/syslog # To view logs
 ```
+## Load balancing
+Make sure you're in mango and not in the zone.
+```zsh
+triton image create --description='ShiFoo(Python3.11) Code Monkey Execution' --wait --json shifoox-py312x-001 shifoox-py312x 1.0.0
+triton instance create --name=shifoox-py312x-002 --tag='triton.cns.services=shifoox-py312x' --network=zones --affinity='instance!=shifoox-py312x-001' shifoox-py312x z1-standard
+triton instance create --name=shifoox-py312x-003 --tag='triton.cns.services=shifoox-py312x' --network=zones --affinity='instance!=shifoox-py312x-001' --affinity='instance!=shifoox-py312x-002' shifoox-py312x z1-standard
+triton instance create --name=shifoox-py312x-004 --tag='triton.cns.services=shifoox-py312x' --network=zones --affinity='instance!=shifoox-py312x-001' --affinity='instance!=shifoox-py312x-002' --affinity='instance!=shifoox-py312x-003' shifoox-py312x z1-standard
+triton instance create --name=shifoox-py312x-005 --tag='triton.cns.services=shifoox-py312x' --network=zones --affinity='instance!=shifoox-py312x-001' --affinity='instance!=shifoox-py312x-002' --affinity='instance!=shifoox-py312x-003' --affinity='instance!=shifoox-py312x-004' shifoox-py312x z1-standard
+```
+
