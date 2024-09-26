@@ -1,3 +1,4 @@
+## Follow steps
 ```zsh
 ssh <uq_username>@mango.eait.uq.edu.au
 triton profile set shifoox
@@ -96,3 +97,37 @@ WantedBy=multi-user.target
 4. systemctl daemon-reload
 5. systemctl restart monkey
 6. systemctl status monkey
+
+## Adding rsyslog
+syslog is the default syslogd on Debian systems and allows us to help debug any future issues
+<br>
+```zsh
+apt-get install rsyslog -y
+systemctl enable rsyslog
+systemctl start rsyslog
+```
+`vi /etc/rsyslog.conf` <br>
+Find and uncomment the following lines to make your server listens to the udp and tcp ports in the MODULES section as shown below; 
+Make sure to also add the $template line below `input(type="imtcp" port="514")`
+```vim
+...
+#################
+#### MODULES ####
+#################
+...
+
+# provides UDP syslog reception
+module(load="imudp")
+input(type="imudp" port="514")
+
+# provides TCP syslog reception
+module(load="imtcp")
+input(type="imtcp" port="514")
+$template RemInputLogs, "/var/log/remotelogs/%FROMHOST-IP%/%PROGRAMNAME%.log"
+*.* ?RemInputLogs        ### ADDME
+```
+```zsh
+systemctl restart rsyslog
+systemctl status rsyslog # Should be active
+tail -f /var/log/syslog # To view logs
+```
