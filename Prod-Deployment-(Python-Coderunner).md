@@ -1,7 +1,7 @@
 ```zsh
 ssh <uq_username>@mango.eait.uq.edu.au
 triton profile set shifoox
-triton instance create --name=shifoo-py313x-001 --network=zones webproject z1-standard
+triton instance create --name=shifoo-py312x-001 --network=zones webproject z1-standard
 triton instance tag set shifoo-py311x-001 triton.cns.services=shifoo-py311x
 ```
 ssh into the zone
