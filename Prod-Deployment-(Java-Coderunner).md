@@ -138,3 +138,14 @@ $template RemInputLogs, "/var/log/remotelogs/%FROMHOST-IP%/%PROGRAMNAME%.log"
 systemctl restart rsyslog
 systemctl status rsyslog # Should be active
 tail -f /var/log/syslog # To view logs
+```
+
+## Load balancing
+```zsh
+triton image create --description='Shifoo Java22 executor' --wait --json shifoox-java22x-001 shifoox-java22x 1.0.0
+triton instance create --name=shifoox-java22x-002 --tag='triton.cns.services=shifoox-java22x' --network=zones --affinity='instance!=shifoox-java22x-001' shifoox-java22x z1-standard
+triton instance create --name=shifoox-java22x-003 --tag='triton.cns.services=shifoox-java22x' --network=zones --affinity='instance!=shifoox-java22x-001' --affinity='instance!=shifoox-java22x-002' shifoox-java22x z1-standard
+triton instance create --name=shifoox-java22x-004 --tag='triton.cns.services=shifoox-java22x' --network=zones --affinity='instance!=shifoox-java22x-001' --affinity='instance!=shifoox-java22x-002' --affinity='instance!=shifoox-java22x-003' shifoox-java22x z1-standard
+triton instance create --name=shifoox-java22x-005 --tag='triton.cns.services=shifoox-java22x' --network=zones --affinity='instance!=shifoox-java22x-001' --affinity='instance!=shifoox-java22x-002' --affinity='instance!=shifoox-java22x-003' --affinity='instance!=shifoox-java22x-004' shifoox-java22x z1-standard
+```
+`zinfo shifoox-java22x` to view all the create instances
