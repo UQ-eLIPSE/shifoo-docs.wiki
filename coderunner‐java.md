@@ -1,7 +1,7 @@
 # Local Dev Setup
 
 ```gitattributes
-git checkout git@github.com:UQ-eLIPSE/coderunner-java.git
+git clone git@github.com:UQ-eLIPSE/coderunner-java.git
 cd coderunner-java
 ```
 ```zsh
