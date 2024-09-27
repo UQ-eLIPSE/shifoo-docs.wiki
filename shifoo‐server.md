@@ -1,9 +1,9 @@
 ```gitattributes
 git clone git@github.com:UQ-eLIPSE/shifoo-server.git
+cd shifoo-server
 git checkout develop
 ```
 ```zsh
-cd shifoo-server
 cp config.json.example config.json
 npm i -g rimraf
 yarn
