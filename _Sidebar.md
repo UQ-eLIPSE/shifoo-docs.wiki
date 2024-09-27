@@ -3,7 +3,7 @@
 * [coderunner-java](https://github.com/UQ-eLIPSE/shifoo-docs/wiki/coderunner%E2%80%90java)
 * [coderunner-python](https://github.com/UQ-eLIPSE/shifoo-docs/wiki/coderunner%E2%80%90python)
 * [shifoo-server](https://github.com/UQ-eLIPSE/shifoo-docs/wiki/shifoo%E2%80%90server)
-* [shifoo-client](https://github.com/UQ-eLIPSE/shifoo-docs/wiki/Development-Environment)
+* [shifoo-client](https://github.com/UQ-eLIPSE/shifoo-docs/wiki/shifoo%E2%80%90client)
 
 ## Deployments
 * [Client & Server](https://github.com/UQ-eLIPSE/shifoo-docs/wiki/Prod-Deployment-(Client-&-Server))
