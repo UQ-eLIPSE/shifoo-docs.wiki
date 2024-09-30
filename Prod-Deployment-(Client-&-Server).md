@@ -112,7 +112,7 @@ Paste the following:
 ```env
 NODE_ENV=production
 VUE_APP_API=/api/
-VUE_APP_WEBSOCKET_API=/api/
+VUE_APP_WEBSOCKET_API=/
 ```
 ```zsh
 yarn && yarn build
