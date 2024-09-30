@@ -1,7 +1,7 @@
 > This doc outlines steps to test the coderunners deployed as triton instances. If you want to test the questions locally, see `scripts/runLocalTests/README.md`.
 > This might be helpful to test only the logic of the tests, and not if the coderunners are functional
  
-In the `shifoo-questions` repository, head to `scripts` folder and run yarn or `npm i`
+In the `shifoo-questions` repository, head to `scripts` folder and run `yarn` or `npm i`
 <br>
 There are generally two ways of testing the coderunners <br>
 If you want to test an individual test case, i.e. `python_gui3` or just an individual zone, [testAnswers.js](#testanswersjs) is recommended. <br>
