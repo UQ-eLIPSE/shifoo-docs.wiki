@@ -5,3 +5,4 @@
 4. Once you have 2 approvals, please use the method of `squash and merge` when merging your PR
 5. Go to the specific course site and head to `Repositories` page
 6. Click the `Update` button
+7. Check that your questions are reflected in the repositories
