@@ -18,3 +18,5 @@
 * ### Questions
   * [Upload repo questions onto shifoo](https://github.com/UQ-eLIPSE/shifoo-docs/wiki/Uploading-repo-questions)
   * [Update repo questions](https://github.com/UQ-eLIPSE/shifoo-docs/wiki/Update-Questions-on-shifoo)
+* ### Admin
+  * [Add Extension]()
