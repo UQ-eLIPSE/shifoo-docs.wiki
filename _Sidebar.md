@@ -22,3 +22,4 @@
   * [Add new Course Branch](https://github.com/UQ-eLIPSE/shifoo-docs/wiki/Add-New-Course-Branch-in-shifoo%E2%80%90questions-repo)
   * [Add Extension](https://github.com/UQ-eLIPSE/shifoo-docs/wiki/Add-extensions-to-user-for-specific-module)
   * [Update Question ranks](https://github.com/UQ-eLIPSE/shifoo-docs/wiki/Update-Question-Ranks)
+  * [Backup Semester Data](https://github.com/UQ-eLIPSE/shifoo-docs/wiki/Backup-semester-data)
