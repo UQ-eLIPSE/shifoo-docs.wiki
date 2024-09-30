@@ -4,6 +4,7 @@
 * [coderunner-python](https://github.com/UQ-eLIPSE/shifoo-docs/wiki/coderunner%E2%80%90python)
 * [shifoo-server](https://github.com/UQ-eLIPSE/shifoo-docs/wiki/shifoo%E2%80%90server)
 * [shifoo-client](https://github.com/UQ-eLIPSE/shifoo-docs/wiki/shifoo%E2%80%90client)
+* [Troubleshooting](https://github.com/UQ-eLIPSE/shifoo-docs/wiki/Troubleshooting-(Setup-Local-Dev-Environments))
 
 ## Deployments
 * [Client & Server](https://github.com/UQ-eLIPSE/shifoo-docs/wiki/Prod-Deployment-(Client-&-Server))
@@ -12,3 +13,7 @@
 
 ## Testing
 * [Coderunners zone testing](https://github.com/UQ-eLIPSE/shifoo-docs/wiki/Coderunners-zone-testing)
+
+## HOWTOs
+### Questions
+*  [Upload repo questions onto shifoo]()
