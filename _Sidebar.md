@@ -19,4 +19,6 @@
   * [Upload repo questions onto shifoo](https://github.com/UQ-eLIPSE/shifoo-docs/wiki/Uploading-repo-questions)
   * [Update repo questions](https://github.com/UQ-eLIPSE/shifoo-docs/wiki/Update-Questions-on-shifoo)
 * ### Admin
-  * [Add Extension]()
+  * [Add new Course Branch](https://github.com/UQ-eLIPSE/shifoo-docs/wiki/Add-New-Course-Branch-in-shifoo%E2%80%90questions-repo)
+  * [Add Extension](https://github.com/UQ-eLIPSE/shifoo-docs/wiki/Add-extensions-to-user-for-specific-module)
+  * [Update Question ranks](https://github.com/UQ-eLIPSE/shifoo-docs/wiki/Update-Question-Ranks)
