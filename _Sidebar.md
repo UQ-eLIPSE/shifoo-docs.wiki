@@ -16,4 +16,4 @@
 
 ## HOWTOs
 * ### Questions
-  * [Upload repo questions onto shifoo]()
+  * [Upload repo questions onto shifoo](https://github.com/UQ-eLIPSE/shifoo-docs/wiki/Uploading-repo-questions)
